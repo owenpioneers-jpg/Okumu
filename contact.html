@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Perminter Owen Otieno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      Perminter Owen Otieno<span class="logo-dot">.</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"    class="nav-link">Home</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="about.html"    class="nav-link">About</a></li>
+      <li><a href="contact.html"  class="nav-link active">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ MOBILE MENU ░░ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html"    class="mob-link">Home</a>
+    <a href="projects.html" class="mob-link">Projects</a>
+    <a href="services.html" class="mob-link">Services</a>
+    <a href="about.html"    class="mob-link">About</a>
+    <a href="contact.html"  class="mob-link active">Contact</a>
+    <a href="contact.html"  class="mob-cta">Hire Me</a>
+  </div>
+
+  <!-- ░░ PAGE HERO ░░ -->
+  <header class="contact-hero">
+    <div class="contact-hero-inner">
+      <div class="contact-hero-text">
+        <p class="contact-eyebrow">
+          <span class="eyebrow-line"></span>
+          Get in Touch
+        </p>
+        <h1 class="contact-hero-title">
+          Let's Build<br />
+          Something<br />
+          <em>Great.</em>
+        </h1>
+        <p class="contact-hero-desc">
+          Have a project in mind or just want to say hello?
+          Fill in the form or reach out directly I reply within 24 hours.
+        </p>
+      </div>
+
+      <!-- Quick contact pills -->
+      <div class="contact-quick">
+        <a href="mailto:owenpioneers@gmail.com" class="quick-pill">
+          <span class="qp-icon">✉</span>
+          <span class="qp-text">owenpioneers@gmail.com</span>
+          <span class="qp-arrow">↗</span>
+        </a>
+        <a href="tel:+254742184483" class="quick-pill">
+          <span class="qp-icon">✆</span>
+          <span class="qp-text">+254 742 184 483</span>
+          <span class="qp-arrow">↗</span>
+        </a>
+        <a href="https://wa.me/254742184483" target="_blank" rel="noopener" class="quick-pill quick-pill--wa">
+          <span class="qp-icon">◉</span>
+          <span class="qp-text">Chat on WhatsApp</span>
+          <span class="qp-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ░░ MAIN CONTACT BODY ░░ -->
+  <main class="contact-main">
+
+    <!-- ── LEFT: Form ── -->
+    <div class="contact-form-wrap reveal-left">
+
+      <div class="form-heading">
+        <p class="form-label">Send a Message</p>
+        <p class="form-sub">Tell me about your project — the more detail the better.</p>
+      </div>
+
+      <form class="contact-form" id="contactForm" 
+      action="https://formspree.io/f/mvzdwkob" 
+      method="POST" 
+      novalidate>
+
+        <!-- Row 1: Name + Email -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name <span class="req">*</span></label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="e.g. Owen Amisi"
+              autocomplete="name"
+              required
+            />
+            <span class="field-error" id="nameError">Please enter your name.</span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@company.com"
+              autocomplete="email"
+              required
+            />
+            <span class="field-error" id="emailError">Please enter a valid email.</span>
+          </div>
+        </div>
+
+        <!-- Row 2: Phone + Budget -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp <span class="req-opt">(optional)</span></label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+254 7XX XXX XXX"
+              autocomplete="tel"
+            />
+          </div>
+          <div class="form-group">
+            <label for="budget">Budget Range <span class="req">*</span></label>
+            <div class="select-wrap">
+              <select id="budget" name="budget" required>
+                <option value="" disabled selected>Select a range</option>
+                <option value="under-500">Under 7000ksh</option>
+                <option value="500-2000">7000ksh – 15000ksh</option>
+                <option value="2000-5000">15000ksh – 20000ksh</option>
+                <option value="5000-15000">20000ksh – 30000ksh</option>
+                <option value="15000plus">30000ksh+</option>
+              </select>
+              <span class="select-arrow">↓</span>
+            </div>
+            <span class="field-error" id="budgetError">Please select a budget range.</span>
+          </div>
+        </div>
+
+        <!-- Service selector -->
+        <div class="form-group">
+          <label>Service Needed <span class="req">*</span></label>
+          <div class="service-chips" id="serviceChips">
+            <button type="button" class="chip" data-value="uxdesign">UI/UX Design</button>
+            <button type="button" class="chip" data-value="webdev">Web Development</button>
+            <button type="button" class="chip" data-value="interactive">3D &amp; Interactive</button>
+            <button type="button" class="chip" data-value="consulting">Consulting</button>
+            <button type="button" class="chip" data-value="redesign">Web Redesign</button>
+            <button type="button" class="chip" data-value="maintenance">Maintenance</button>
+          </div>
+          <input type="hidden" id="selectedService" name="service" />
+          <span class="field-error" id="serviceError">Please select a service.</span>
+        </div>
+
+        <!-- Message -->
+        <div class="form-group">
+          <label for="message">Project Details <span class="req">*</span></label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Tell me about your project — goals, timeline, any reference sites you love..."
+            required
+          ></textarea>
+          <span class="char-count" id="charCount">0 / 1000</span>
+          <span class="field-error" id="messageError">Please describe your project.</span>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="form-submit" id="submitBtn">
+          <span class="submit-text">Send Message</span>
+          <span class="submit-icon">→</span>
+          <span class="submit-spinner" aria-hidden="true"></span>
+        </button>
+
+      </form>
+
+      <!-- Success state -->
+      <div class="form-success" id="formSuccess" aria-live="polite">
+        <div class="success-icon">✓</div>
+        <h3>Message sent!</h3>
+        <p>Thanks for reaching out. I'll get back to you within 24 hours.</p>
+        <button class="success-reset" id="resetBtn">Send another message</button>
+      </div>
+
+    </div>
+
+    <!-- ── RIGHT: Info panel ── -->
+    <aside class="contact-info reveal-right">
+
+      <!-- Availability badge -->
+      <div class="avail-card">
+        <span class="avail-dot"></span>
+        <div>
+          <p class="avail-status">Currently Available</p>
+          <p class="avail-note">Open to new projects — typical start date within 2 weeks.</p>
+        </div>
+      </div>
+
+      <!-- Contact details -->
+      <div class="info-block">
+        <p class="info-label">Email</p>
+        <a href="mailto:owenpioneers@gmail.com" class="info-value">
+          owenpioneers@gmail.com
+        </a>
+      </div>
+
+      <div class="info-block">
+        <p class="info-label">Phone / WhatsApp</p>
+        <a href="tel:+254742184483" class="info-value">+254 742 184 483</a>
+      </div>
+
+      <div class="info-block">
+        <p class="info-label">Location</p>
+        <p class="info-value">
+          Nairobi, Kenya
+          <span class="info-note">Available for remote work globally</span>
+        </p>
+      </div>
+
+      <div class="info-block">
+        <p class="info-label">Response Time</p>
+        <p class="info-value">Within 24 hours
+          <span class="info-note">Mon – Fri · 8 am – 4 pm EAT</span>
+        </p>
+      </div>
+
+      <!-- Socials -->
+      <div class="info-socials">
+        <p class="info-label">Find Me Online</p>
+        <div class="social-list">
+          <a href="https://github.com/owenpioneers-jpg" class="social-item" aria-label="GitHub">
+            <span class="si-code">GH</span>
+            <span class="si-name">GitHub</span>
+            <span class="si-arrow">↗</span>
+          </a>
+          <a href="whatsapp://send?phone=254742184483" class="social-item" aria-label="Whatsapp">
+            <span class="si-code">WA</span>
+            <span class="si-name">Whatsapp</span>
+            <span class="si-arrow">↗</span>
+          </a>
+          <a href="https://facebook.com/owenmanzur" class="social-item" aria-label="Facebook">
+            <span class="si-code">FB</span>
+            <span class="si-name">Facebook</span>
+            <span class="si-arrow">↗</span>
+          </a>
+          <a href="https://instagram.com/owenicardi17" class="social-item" aria-label="Instagram">
+            <span class="si-code">IG</span>
+            <span class="si-name">Instagram</span>
+            <span class="si-arrow">↗</span>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- FAQ -->
+      <div class="info-faq">
+        <p class="info-label">Quick Answers</p>
+
+        <details class="faq-item">
+          <summary class="faq-q">How long does a project take?</summary>
+          <p class="faq-a">
+            Simple sites: 1 – 3 weeks. Full web apps: 6 – 12 weeks.
+            It depends on scope — we'll agree a clear timeline before starting.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Do you work with international clients?</summary>
+          <p class="faq-a">
+            Yes — fully remote-capable. I've worked with clients across Africa,
+            Europe and North America with no issues.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">What's your payment structure?</summary>
+          <p class="faq-a">
+            50% upfront, 50% on delivery for standard projects.
+            Larger projects are split into milestones.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Do you offer post-launch support?</summary>
+          <p class="faq-a">
+            Yes — 30 days of bug-fix support is included free.
+            For ongoing maintenance, see my <a href="services.html#maintenance">maintenance plans</a>.
+          </p>
+        </details>
+      </div>
+
+    </aside>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">P.O Owen Amisi<span class="logo-dot">.</span></a>
+        <p>Creating immersive digital experiences through design and cutting-edge technology.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/owenpioneers-jpg" aria-label="GitHub">GH</a>
+          <a href="https://instagram.com/owenicardi17" aria-label="Instagram">IG</a>
+          <a href="https://facebook.com/owenmanzur" aria-label="Facebook">FB</a>
+          <a href="whatsapp://send?phone=254742184483" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#webdev">Web Development</a></li>
+          <li><a href="services.html#uxdesign">UI/UX Design</a></li>
+          <li><a href="services.html#interactive">3D &amp; Interactive</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+          <li><a href="services.html#redesign">Web Redesign</a></li>
+          <li><a href="services.html#maintenance">Website Maintenance</a></li>
+          <li><a href="services.html#blogwriting">Blog Writing</a></li>
+          <li><a href="services.html#portfolio">Portfolio Development</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:owenpioneers@gmail.com">owenpioneers@gmail.com</a></li>
+          <li><a href="tel:+254742184483">+254 742 184 483</a></li>
+          <li><a href="contact.html">Hire Me</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Perminter Owen Otieno. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+
+</body>
+</html>

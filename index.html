@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P.O Owen Amisi - UI/UX & Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      P.O Owen Amisi<span class="logo-dot">.</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ MOBILE MENU ░░ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="mob-link active">Home</a>
+    <a href="projects.html" class="mob-link">Projects</a>
+    <a href="services.html" class="mob-link">Services</a>
+    <a href="about.html" class="mob-link">About</a>
+    <a href="contact.html" class="mob-link">Contact</a>
+    <a href="contact.html" class="mob-cta">Hire Me</a>
+  </div>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <p class="hero-eyebrow">
+          <span class="eyebrow-line"></span>
+          UI/UX &amp; Web Developer · Nairobi, KE
+        </p>
+
+        <h1 class="hero-title">
+          <span class="title-line" data-delay="0">Crafting</span>
+          <span class="title-line accent" data-delay="120">Digital</span>
+          <span class="title-line" data-delay="240">Experiences.</span>
+        </h1>
+
+        <p class="hero-desc">
+          I design and build fast, immersive websites and web apps
+          that make people stop scrolling and start engaging.
+        </p>
+
+        <div class="hero-actions">
+          <a href="projects.html" class="btn-primary">View Projects</a>
+          <a href="contact.html" class="btn-outline">Let's Talk →</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <strong data-count="7" data-suffix="+">0+</strong>
+            <span>Projects</span>
+          </div>
+          <div class="stat-sep"></div>
+          <div class="stat">
+            <strong data-count="2" data-suffix="yrs">0yrs</strong>
+            <span>Experience</span>
+          </div>
+          <div class="stat-sep"></div>
+          <div class="stat">
+            <strong data-count="100" data-suffix="%">0%</strong>
+            <span>Satisfaction</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- Three.js scene renders here -->
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-bar"><div class="scroll-fill"></div></div>
+    </div>
+  </section>
+
+  <!-- ░░ MARQUEE ░░ -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>UI/UX Design</span><span class="sep">✦</span>
+      <span>Web Development</span><span class="sep">✦</span>
+      <span>Three.js &amp; WebGL</span><span class="sep">✦</span>
+      <span>React &amp; Next.js</span><span class="sep">✦</span>
+      <span>Motion &amp; Animation</span><span class="sep">✦</span>
+      <span>Brand Websites</span><span class="sep">✦</span>
+      <span>Web Redesign</span><span class="sep">✦</span>
+      <span>Website Maintenance</span><span class="sep">✦</span>
+      <span>UI/UX Design</span><span class="sep">✦</span>
+      <span>Web Development</span><span class="sep">✦</span>
+      <span>Three.js &amp; WebGL</span><span class="sep">✦</span>
+      <span>Brand Websites</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ░░ SELECTED WORK — Top 3 featured ░░ -->
+  <section class="work-section" id="work">
+    <div class="section-header reveal">
+      <p class="section-label">Selected Work</p>
+      <h2 class="section-title">Recent Projects</h2>
+      <a href="projects.html" class="section-more">All Projects →</a>
+    </div>
+
+    <!-- Row 1: featured left + 2 stacked right -->
+    <div class="work-grid">
+
+      <a href="projects.html#rabweb" class="work-card work-card--featured reveal" data-delay="0">
+        <div class="card-img">
+          <img
+            src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=1000&q=80"
+            alt="Rab Web Solutions"
+            loading="lazy"
+          />
+          <div class="card-hover-label">View Project →</div>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Web Development · Agency Site</span>
+          <h3 class="card-title">Rab Web Solutions</h3>
+          <p class="card-desc">
+            A full-service digital agency website built for impact and lead generation —
+            showcasing branding, development and marketing services.
+          </p>
+          <div class="card-tags">
+            <span>HTML/CSS</span><span>JavaScript</span><span>UI/UX</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="projects.html#rabcap" class="work-card reveal" data-delay="100">
+        <div class="card-img">
+          <img
+            src="images/rablogo.jpg"
+            alt="Rab Cap"
+            loading="lazy"
+          />
+          <div class="card-hover-label">View Project →</div>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">E-Commerce · Fashion</span>
+          <h3 class="card-title">Rab Cap</h3>
+          <p class="card-desc">
+            Sleek headwear e-commerce store with product filtering, cart and a bold visual identity.
+          </p>
+          <div class="card-tags">
+            <span>React</span><span>Shopify</span><span>UI Design</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="projects.html#rabwatch" class="work-card reveal" data-delay="200">
+        <div class="card-img">
+          <img
+            src="images/rabwd.jpg"
+            alt="Rab Watch Dealers"
+            loading="lazy"
+          />
+          <div class="card-hover-label">View Project →</div>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">E-Commerce · Luxury Retail</span>
+          <h3 class="card-title">Rab Watch Dealers</h3>
+          <p class="card-desc">
+            Luxury watch dealership site with cinematic showcases, enquiry flows and a refined dark aesthetic.
+          </p>
+          <div class="card-tags">
+            <span>HTML/CSS</span><span>JS</span><span>3D Preview</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- Row 2: remaining 4 projects in equal-column grid -->
+    <div class="work-grid work-grid--four">
+
+      <a href="projects.html#cityscope" class="work-card reveal" data-delay="0">
+        <div class="card-img">
+          <img
+            src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=800&q=80"
+            alt="City Scope Pharmacy System"
+            loading="lazy"
+          />
+          <div class="card-hover-label">View Project →</div>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Web App · Healthcare</span>
+          <h3 class="card-title">City Scope Pharmacy</h3>
+          <p class="card-desc">
+            Pharmacy management system with inventory, POS and prescription tracking for a Nairobi pharmacy.
+          </p>
+          <div class="card-tags">
+            <span>React</span><span>Node.js</span><span>MySQL</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="projects.html#rabfitness" class="work-card reveal" data-delay="100">
+        <div class="card-img">
+          <img
+            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80"
+            alt="Rab Fitness Gym"
+            loading="lazy"
+          />
+          <div class="card-hover-label">View Project →</div>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Brand Website · Fitness</span>
+          <h3 class="card-title">Rab Fitness Gym</h3>
+          <p class="card-desc">
+            High-energy gym site with class scheduling, membership plans and trainer profiles.
+          </p>
+          <div class="card-tags">
+            <span>HTML/CSS</span><span>JS</span><span>UI/UX</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="projects.html#rabspa" class="work-card reveal" data-delay="200">
+        <div class="card-img">
+          <img
+            src="images/rabreception.jpeg"
+            alt="Rab Massage and Spa"
+            loading="lazy"
+          />
+          <div class="card-hover-label">View Project →</div>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Brand Website · Wellness</span>
+          <h3 class="card-title">Rab Massage &amp; Spa</h3>
+          <p class="card-desc">
+            Calming luxury spa site with online booking, service menus and a serene visual experience.
+          </p>
+          <div class="card-tags">
+            <span>HTML/CSS</span><span>JS</span><span>Booking UI</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="projects.html#coffc" class="work-card reveal" data-delay="300">
+        <div class="card-img">
+          <img
+            src="images/COFFC.jpeg"
+            alt="Christ Our Firm Foundation Church"
+            loading="lazy"
+          />
+          <div class="card-hover-label">View Project →</div>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Multi-Page · Church</span>
+          <h3 class="card-title">Christ Our Firm Foundation</h3>
+          <p class="card-desc">
+            Seven-page church website with events calendar, sermon downloads, giving portal and volunteer sign-up.
+          </p>
+          <div class="card-tags">
+            <span>HTML/CSS</span><span>JS</span><span>jsPDF</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ░░ SERVICES TEASER ░░ -->
+  <section class="services-teaser" id="services">
+    <div class="section-header reveal">
+      <p class="section-label">What I Do</p>
+      <h2 class="section-title">Services</h2>
+      <a href="services.html" class="section-more">All Services →</a>
+    </div>
+
+    <div class="services-list">
+      <a href="services.html#uxdesign" class="service-row reveal" data-delay="0">
+        <span class="svc-num">01</span>
+        <div class="svc-body">
+          <h3>UI/UX Design</h3>
+          <p>Research, wireframes, design systems and pixel-perfect Figma prototypes.</p>
+        </div>
+        <span class="svc-arrow">↗</span>
+      </a>
+      <a href="services.html#webdev" class="service-row reveal" data-delay="80">
+        <span class="svc-num">02</span>
+        <div class="svc-body">
+          <h3>Web Development</h3>
+          <p>Fast, responsive, SEO-ready websites and web applications.</p>
+        </div>
+        <span class="svc-arrow">↗</span>
+      </a>
+      <a href="services.html#interactive" class="service-row reveal" data-delay="160">
+        <span class="svc-num">03</span>
+        <div class="svc-body">
+          <h3>3D &amp; Interactive</h3>
+          <p>Three.js scenes, WebGL environments and scroll-driven animations.</p>
+        </div>
+        <span class="svc-arrow">↗</span>
+      </a>
+      <a href="services.html#consulting" class="service-row reveal" data-delay="240">
+        <span class="svc-num">04</span>
+        <div class="svc-body">
+          <h3>Consulting</h3>
+          <p>Tech audits, frontend architecture and product strategy for startups.</p>
+        </div>
+        <span class="svc-arrow">↗</span>
+      </a>
+      <a href="services.html#redesign" class="service-row reveal" data-delay="320">
+        <span class="svc-num">05</span>
+        <div class="svc-body">
+          <h3>Web Redesign</h3>
+          <p>We redesign your website from middle-class to elite level.</p>
+        </div>
+        <span class="svc-arrow">↗</span>
+      </a>
+      <a href="services.html#maintenance" class="service-row reveal" data-delay="400">
+        <span class="svc-num">06</span>
+        <div class="svc-body">
+          <h3>Website Maintenance</h3>
+          <p>We keep your website up-to-date, secure and performing at its best.</p>
+        </div>
+        <span class="svc-arrow">↗</span>
+      </a>
+        <a href="services.html#redesign" class="service-row reveal" data-delay="320">
+        <span class="svc-num">07</span>
+        <div class="svc-body">
+          <h3>Blog Writing</h3>
+          <p>we write professional blogs and human understandable.</p>
+        </div>
+        <span class="svc-arrow">↗</span>
+      </a>
+      <a href="services.html#redesign" class="service-row reveal" data-delay="320">
+        <span class="svc-num">08</span>
+        <div class="svc-body">
+          <h3>Portfolio Development</h3>
+          <p>we create stunning portfolios that showcase your work effectively.</p>
+        </div>
+        <span class="svc-arrow">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ░░ CTA BAND ░░ -->
+  <section class="cta-band reveal">
+    <div class="cta-band-inner">
+      <div class="cta-band-text">
+        <p class="cta-band-label">Available for Work</p>
+        <h2 class="cta-band-title">
+          Got a project?<br /><em>Let's build it.</em>
+        </h2>
+        <a href="contact.html" class="btn-primary">Start a Conversation</a>
+      </div>
+      <div class="cta-band-meta">
+        <p>owenpioneers@gmail.com</p>
+        <p>+254 742 184 483</p>
+        <p>Nairobi, Kenya</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">P.O Owen Amisi<span class="logo-dot">.</span></a>
+        <p>Creating immersive digital experiences through design and cutting-edge technology.</p>
+           <div class="footer-socials">
+          <a href="https://github.com/owenpioneers-jpg" aria-label="GitHub">GH</a>
+          <a href="https://instagram.com/owenicardi17" aria-label="Instagram">IG</a>
+<a href="whatsapp://send?phone=254742184483" aria-label="WhatsApp">WA</a>
+          <a href="https://facebook.com/owenmanzur" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#webdev">Web Development</a></li>
+          <li><a href="services.html#uxdesign">UI/UX Design</a></li>
+          <li><a href="services.html#interactive">3D &amp; Interactive</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+          <li><a href="services.html#redesign">Web Redesign</a></li>
+          <li><a href="services.html#maintenance">Website Maintenance</a></li>
+             <li><a href="services.html#blogwriting">Blog Writing</a></li>
+          <li><a href="services.html#portfolio">Portfolio Development</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:owenpioneers@gmail.com">owenpioneers@gmail.com</a></li>
+          <li><a href="tel:+254742184483">+254 742 184 483</a></li>
+          <li><a href="contact.html">Hire Me</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Perminter Owen Otieno. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

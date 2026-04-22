@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — P.O Owen Amisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="services.css" />
+</head>
+<body>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      P.O Owen Amisi<span class="logo-dot">.</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="services.html" class="nav-link active">Services</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ MOBILE MENU ░░ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="mob-link">Home</a>
+    <a href="projects.html" class="mob-link">Projects</a>
+    <a href="services.html" class="mob-link active">Services</a>
+    <a href="about.html" class="mob-link">About</a>
+    <a href="contact.html" class="mob-link">Contact</a>
+    <a href="contact.html" class="mob-cta">Hire Me</a>
+  </div>
+
+  <!-- ░░ PAGE HERO ░░ -->
+  <header class="page-hero">
+    <div class="page-hero-inner">
+      <p class="page-hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        What I Offer
+      </p>
+      <h1 class="page-hero-title">Services</h1>
+      <p class="page-hero-desc">
+        End-to-end digital solutions from concept to shipping.
+        Every project gets obsessive attention to detail and a commitment to real results.
+      </p>
+    </div>
+    <div class="page-hero-scroll">
+      <span>Explore</span>
+      <div class="scroll-bar"><div class="scroll-fill"></div></div>
+    </div>
+  </header>
+
+  <!-- ░░ SERVICES LIST ░░ -->
+  <main class="services-main">
+
+    <!-- 01 · UI/UX Design -->
+    <article class="svc-block reveal" id="uxdesign">
+      <div class="svc-block-header">
+        <span class="svc-block-num">01</span>
+        <div class="svc-block-icon">◈</div>
+      </div>
+
+      <div class="svc-block-body">
+        <h2 class="svc-block-title">UI/UX Design</h2>
+        <p class="svc-block-lead">
+          Great products start with deep user understanding. I research, map, wireframe
+          and prototype until the experience feels inevitable then I make it beautiful.
+        </p>
+        <ul class="svc-block-list">
+          <li>User Research &amp; Persona Mapping</li>
+          <li>Wireframes &amp; Interactive Prototypes</li>
+          <li>Design Systems &amp; Component Libraries</li>
+          <li>Usability Testing &amp; Iteration</li>
+          <li>Figma / Framer Handoff</li>
+        </ul>
+        <div class="svc-block-actions">
+          <a href="contact.html" class="btn-primary">Start a Design Project</a>
+          <a href="projects.html" class="btn-outline">See Design Work →</a>
+        </div>
+      </div>
+
+      <div class="svc-block-visual">
+        <img
+          src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&q=80"
+          alt="UI/UX Design work"
+          loading="lazy"
+        />
+      </div>
+    </article>
+
+    <!-- 02 · Web Development -->
+    <article class="svc-block svc-block--alt reveal" id="webdev">
+      <div class="svc-block-header">
+        <span class="svc-block-num">02</span>
+        <div class="svc-block-icon">⬡</div>
+      </div>
+
+      <div class="svc-block-body">
+        <h2 class="svc-block-title">Web Development</h2>
+        <p class="svc-block-lead">
+          I build fast, accessible and maintainable websites and web apps.
+          Performance and clean code aren't optional they're the baseline.
+        </p>
+        <ul class="svc-block-list">
+          <li>Custom HTML / CSS / JavaScript Websites</li>
+          <li>React, Next.js &amp; Vue.js Applications</li>
+          <li>REST &amp; GraphQL API Integration</li>
+          <li>SEO Optimisation &amp; Core Web Vitals</li>
+          <li>CMS Integration (WordPress, Sanity, Contentful)</li>
+        </ul>
+        <div class="svc-block-actions">
+          <a href="contact.html" class="btn-primary">Start a Web Project</a>
+          <a href="projects.html" class="btn-outline">See Web Work →</a>
+        </div>
+      </div>
+
+      <div class="svc-block-visual">
+        <img
+          src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&q=80"
+          alt="Web development project"
+          loading="lazy"
+        />
+      </div>
+    </article>
+
+    <!-- 03 · 3D & Interactive -->
+    <article class="svc-block reveal" id="interactive">
+      <div class="svc-block-header">
+        <span class="svc-block-num">03</span>
+        <div class="svc-block-icon">◉</div>
+      </div>
+
+      <div class="svc-block-body">
+        <h2 class="svc-block-title">3D &amp; Interactive</h2>
+        <p class="svc-block-lead">
+          WebGL and Three.js experiences that put your brand in a league of its own.
+          From product viewers to full 3D worlds if it runs in a browser, I can build it.
+        </p>
+        <ul class="svc-block-list">
+          <li>Three.js / WebGL Scenes</li>
+          <li>Interactive 3D Product Viewers</li>
+          <li>Particle Systems &amp; Generative Art</li>
+          <li>Scroll-driven Animations</li>
+          <li>Canvas &amp; SVG Animation</li>
+        </ul>
+        <div class="svc-block-actions">
+          <a href="contact.html" class="btn-primary">Build a 3D Experience</a>
+          <a href="projects.html" class="btn-outline">See 3D Work →</a>
+        </div>
+      </div>
+
+      <div class="svc-block-visual">
+        <img
+          src="images/3d.jpg"
+          alt="3D interactive experience"
+          loading="lazy"
+        />
+      </div>
+    </article>
+
+    <!-- 04 · Consulting -->
+    <article class="svc-block svc-block--alt reveal" id="consulting">
+      <div class="svc-block-header">
+        <span class="svc-block-num">04</span>
+        <div class="svc-block-icon">◎</div>
+      </div>
+
+      <div class="svc-block-body">
+        <h2 class="svc-block-title">Consulting</h2>
+        <p class="svc-block-lead">
+          Need a technical co-pilot for your startup? I help early-stage teams make
+          smart architecture choices, audit existing products and set up scalable workflows.
+        </p>
+        <ul class="svc-block-list">
+          <li>Tech Stack Audits &amp; Recommendations</li>
+          <li>Frontend Architecture Planning</li>
+          <li>Code Reviews &amp; Team Mentorship</li>
+          <li>Product Roadmap Strategy</li>
+          <li>Accessibility (WCAG) Audits</li>
+        </ul>
+        <div class="svc-block-actions">
+          <a href="contact.html" class="btn-primary">Book a Consultation</a>
+        </div>
+      </div>
+
+      <div class="svc-block-visual">
+        <img
+          src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80"
+          alt="Consulting and strategy"
+          loading="lazy"
+        />
+      </div>
+    </article>
+
+    <!-- 05 · Web Redesign -->
+    <article class="svc-block reveal" id="redesign">
+      <div class="svc-block-header">
+        <span class="svc-block-num">05</span>
+        <div class="svc-block-icon">↺</div>
+      </div>
+
+      <div class="svc-block-body">
+        <h2 class="svc-block-title">Web Redesign</h2>
+        <p class="svc-block-lead">
+          Your website is your most powerful sales tool. If it looks dated or converts
+          poorly, I'll take it from middle-class to elite without losing your brand.
+        </p>
+        <ul class="svc-block-list">
+          <li>Full Visual &amp; UX Overhaul</li>
+          <li>Performance &amp; Speed Improvements</li>
+          <li>Mobile-first Responsive Rebuild</li>
+          <li>Conversion Rate Optimisation (CRO)</li>
+          <li>Before / After Audit Report</li>
+        </ul>
+        <div class="svc-block-actions">
+          <a href="contact.html" class="btn-primary">Redesign My Website</a>
+          <a href="projects.html" class="btn-outline">See Redesign Work →</a>
+        </div>
+      </div>
+
+      <div class="svc-block-visual">
+        <img
+          src="images/redesign.jpg"
+          alt="Website redesign project"
+          loading="lazy"
+        />
+      </div>
+    </article>
+
+    <!-- 06 · Website Maintenance -->
+    <article class="svc-block svc-block--alt reveal" id="maintenance">
+      <div class="svc-block-header">
+        <span class="svc-block-num">06</span>
+        <div class="svc-block-icon">⚙</div>
+      </div>
+
+      <div class="svc-block-body">
+        <h2 class="svc-block-title">Website Maintenance</h2>
+        <p class="svc-block-lead">
+          A website isn't a one-time job. I keep yours secure, fast and up-to-date
+          so you can focus on running your business not fighting your site.
+        </p>
+        <ul class="svc-block-list">
+          <li>Regular Content &amp; Plugin Updates</li>
+          <li>Security Monitoring &amp; Patching</li>
+          <li>Uptime &amp; Performance Monitoring</li>
+          <li>Backups &amp; Disaster Recovery</li>
+          <li>Monthly Analytics &amp; Reporting</li>
+        </ul>
+        <div class="svc-block-actions">
+          <a href="contact.html" class="btn-primary">Get a Maintenance Plan</a>
+        </div>
+      </div>
+
+      <div class="svc-block-visual">
+        <img
+          src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80"
+          alt="Website maintenance and support"
+          loading="lazy"
+        />
+      </div>
+    </article>
+
+        <!-- 07 · Blog Writing -->
+    <article class="svc-block reveal" id="blogwriting">
+      <div class="svc-block-header">
+        <span class="svc-block-num">07</span>
+        <div class="svc-block-icon">📝</div>
+      </div>
+
+      <div class="svc-block-body">
+        <h2 class="svc-block-title">Blog Writing</h2>
+        <p class="svc-block-lead">
+          I create engaging, informative blog posts that resonate with your audience and boost your online presence.
+        </p>
+        <ul class="svc-block-list">
+          <li>Content Strategy & Planning</li>
+          <li>SEO Optimization</li>
+          <li>Content Creation & Editing</li>
+          <li>Content Distribution & Promotion</li>
+          <li>Performance Analysis & Reporting</li>
+        </ul>
+        <div class="svc-block-actions">
+          <a href="contact.html" class="btn-primary">Get a Maintenance Plan</a>
+        </div>
+      </div>
+
+      <div class="svc-block-visual">
+        <img
+          src="images/blog.jpg"
+          alt="Blog writing services"
+          loading="lazy"
+        />
+      </div>
+    </article>
+
+      <!-- 08 · Portfolio Development -->
+    <article class="svc-block svc-block--alt reveal" id="portfoliodevelopment">
+      <div class="svc-block-header">
+        <span class="svc-block-num">08</span>
+        <div class="svc-block-icon">🎨</div>
+      </div>
+
+      <div class="svc-block-body">
+        <h2 class="svc-block-title">Portfolio Development</h2>
+        <p class="svc-block-lead">
+          I create stunning portfolios that showcase your work effectively and leave a lasting impression on potential clients.
+        </p>
+        <ul class="svc-block-list">
+          <li>Content Strategy & Planning</li>
+          <li>Design & Development</li>
+          <li>Content Creation & Editing</li>
+          <li>Content Distribution & Promotion</li>
+          <li>Performance Analysis & Reporting</li>
+        </ul>
+        <div class="svc-block-actions">
+          <a href="contact.html" class="btn-primary">Get a Maintenance Plan</a>
+        </div>
+      </div>
+
+      <div class="svc-block-visual">
+        <img
+          src="images/portfolio.jpg"
+          alt="Portfolio development services"
+          loading="lazy"
+        />
+      </div>
+    </article>
+
+  </main>
+
+  <!-- ░░ PROCESS ░░ -->
+  <section class="process-section">
+    <div class="section-header reveal">
+      <p class="section-label">How I Work</p>
+      <h2 class="section-title">My Process</h2>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-step reveal" data-delay="0">
+        <span class="ps-num">01</span>
+        <h3>Discover</h3>
+        <p>Deep-dive into your goals, users and constraints. No assumptions just questions and listening.</p>
+      </div>
+      <div class="process-step reveal" data-delay="100">
+        <span class="ps-num">02</span>
+        <h3>Define</h3>
+        <p>Scope, timeline and deliverables locked in. You know exactly what you're getting before we start.</p>
+      </div>
+      <div class="process-step reveal" data-delay="200">
+        <span class="ps-num">03</span>
+        <h3>Design &amp; Build</h3>
+        <p>Iterative sprints with regular check-ins. You see progress no surprises at the finish line.</p>
+      </div>
+      <div class="process-step reveal" data-delay="300">
+        <span class="ps-num">04</span>
+        <h3>Ship &amp; Support</h3>
+        <p>Polished launch, handoff docs and post-ship support to make sure everything runs smoothly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ TECH STACK ░░ -->
+  <section class="stack-section">
+    <div class="section-header reveal">
+      <p class="section-label">Tools &amp; Tech</p>
+      <h2 class="section-title">My Toolkit</h2>
+    </div>
+    <div class="stack-grid reveal" data-delay="100">
+      <div class="stack-tag">HTML5</div>
+      <div class="stack-tag">CSS3</div>
+      <div class="stack-tag">JavaScript</div>
+      <div class="stack-tag">React</div>
+      <div class="stack-tag">Next.js</div>
+      <div class="stack-tag">Three.js</div>
+      <div class="stack-tag">WebGL</div>
+      <div class="stack-tag">Node.js</div>
+      <div class="stack-tag">Figma</div>
+      <div class="stack-tag">Framer</div>
+      <div class="stack-tag">WordPress</div>
+      <div class="stack-tag">Git &amp; GitHub</div>
+    </div>
+  </section>
+
+  <!-- ░░ CTA BAND ░░ -->
+  <section class="cta-band reveal">
+    <div class="cta-band-inner">
+      <div class="cta-band-text">
+        <p class="cta-band-label">Ready to start?</p>
+        <h2 class="cta-band-title">
+          Tell me about your<br /><em>project.</em>
+        </h2>
+        <a href="contact.html" class="btn-primary">Get in Touch</a>
+      </div>
+      <div class="cta-band-meta">
+        <p>owenpioneers@gmail.com</p>
+        <p>+254 742 184 483</p>
+        <p>Response within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">P.O Owen Amisi<span class="logo-dot">.</span></a>
+        <p>Creating immersive digital experiences through design and cutting-edge technology.</p>
+           <div class="footer-socials">
+          <a href="https://github.com/owenpioneers-jpg" aria-label="GitHub">GH</a>
+          <a href="https://instagram.com/owenicardi17" aria-label="Instagram">IG</a>
+          <a href="https://facebook.com/owenmanzur" aria-label="Facebook">FB</a>
+<a href="whatsapp://send?phone=254742184483" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#webdev">Web Development</a></li>
+          <li><a href="services.html#uxdesign">UI/UX Design</a></li>
+          <li><a href="services.html#interactive">3D &amp; Interactive</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+          <li><a href="services.html#redesign">Web Redesign</a></li>
+          <li><a href="services.html#maintenance">Website Maintenance</a></li>
+             <li><a href="services.html#blogwriting">Blog Writing</a></li>
+          <li><a href="services.html#portfolio">Portfolio Development</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:owenpioneers@gmail.com">owenpioneers@gmail.com</a></li>
+          <li><a href="tel:+254742184483">+254 742 184 483</a></li>
+          <li><a href="contact.html">Hire Me</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Perminter Owen Otieno. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

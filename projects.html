@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — P.O Owen Amisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="projects.css" />
+</head>
+<body>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      P.O Owen Amisi<span class="logo-dot">.</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"    class="nav-link">Home</a></li>
+      <li><a href="projects.html" class="nav-link active">Projects</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="about.html"    class="nav-link">About</a></li>
+      <li><a href="contact.html"  class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ MOBILE MENU ░░ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html"    class="mob-link">Home</a>
+    <a href="projects.html" class="mob-link active">Projects</a>
+    <a href="services.html" class="mob-link">Services</a>
+    <a href="about.html"    class="mob-link">About</a>
+    <a href="contact.html"  class="mob-link">Contact</a>
+    <a href="contact.html"  class="mob-cta">Hire Me</a>
+  </div>
+
+  <!-- ░░ PAGE HERO ░░ -->
+  <header class="projects-hero">
+    <div class="projects-hero-inner">
+      <div class="projects-hero-text">
+        <p class="projects-eyebrow">
+          <span class="eyebrow-line"></span>
+          Selected Work
+        </p>
+        <h1 class="projects-hero-title">
+          Projects<em>.</em>
+        </h1>
+        <p class="projects-hero-desc">
+          Eight real-world projects across web development, e-commerce,
+          healthcare, wellness and faith each built with full attention to
+          design, performance and the people who use them.
+        </p>
+      </div>
+
+      <!-- hero stats -->
+      <div class="projects-hero-stats">
+        <div class="ph-stat">
+          <strong>8</strong>
+          <span>Projects</span>
+        </div>
+        <div class="ph-stat-sep"></div>
+        <div class="ph-stat">
+          <strong>3</strong>
+          <span>Industries</span>
+        </div>
+        <div class="ph-stat-sep"></div>
+        <div class="ph-stat">
+          <strong>100%</strong>
+          <span>Delivered</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ░░ FILTER BAR ░░ -->
+  <div class="filter-bar">
+    <div class="filter-inner">
+      <button class="filter-btn active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="web">Web Dev</button>
+      <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      <button class="filter-btn" data-filter="webapp">Web App</button>
+      <button class="filter-btn" data-filter="brand">Brand Site</button>
+    </div>
+    <span class="filter-count" id="filterCount">8 projects</span>
+  </div>
+
+  <!-- ░░ PROJECTS GRID ░░ -->
+  <main class="projects-main">
+    <div class="projects-grid" id="projectsGrid">
+
+      <!-- ── 01 · Rab Web Solutions ── -->
+      <article
+        class="proj-card proj-card--featured reveal"
+        data-category="web"
+        data-delay="0"
+        id="rabweb"
+      >
+        <a href="https://owenpioneers-jpg.github.io/rabb-web-sltns/index.html" class="proj-card-link" target="_blank" rel="noopener" aria-label="Visit Rab Web Solutions">
+          <div class="proj-img">
+            <img
+              src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=1200&q=80"
+              alt="Rab Web Solutions — Digital Agency Website"
+              loading="lazy"
+            />
+            <div class="proj-img-overlay">
+              <span class="proj-visit">Visit Site ↗</span>
+            </div>
+          </div>
+        </a>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-num">01</span>
+            <span class="proj-cat">Web Development · Agency</span>
+            <span class="proj-year">2025</span>
+          </div>
+          <h2 class="proj-title">Rab Web Solutions</h2>
+          <p class="proj-desc">
+            A full-service digital agency website built to generate leads and showcase
+            branding, development and marketing capabilities. Bold layout, animated
+            sections and a conversion-focused contact flow.
+          </p>
+          <div class="proj-details">
+            <div class="proj-detail-col">
+              <p class="pd-label">Role</p>
+              <p class="pd-value">Designer &amp; Developer</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Timeline</p>
+              <p class="pd-value">3 weeks</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Platform</p>
+              <p class="pd-value">Custom HTML/CSS/JS</p>
+            </div>
+          </div>
+          <div class="proj-tags">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>UI/UX</span>
+            <span>Responsive</span>
+          </div>
+          <a href="https://owenpioneers-jpg.github.io/rabb-web-sltns/index.html" class="proj-cta" target="_blank" rel="noopener">
+            View Live Site <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ── 02 · Rab Cap ── -->
+      <article
+        class="proj-card reveal"
+        data-category="ecommerce"
+        data-delay="80"
+        id="rabcap"
+      >
+        <a href="https://owenpioneers-jpg.github.io/RABCAP/" class="proj-card-link" target="_blank" rel="noopener" aria-label="Visit Rab Cap">
+          <div class="proj-img">
+            <img
+              src="images/rablogo.jpg"
+              alt="Rab Cap — Fashion E-Commerce Store"
+              loading="lazy"
+            />
+            <div class="proj-img-overlay">
+              <span class="proj-visit">Visit Site ↗</span>
+            </div>
+          </div>
+        </a>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-num">02</span>
+            <span class="proj-cat">E-Commerce · Fashion</span>
+            <span class="proj-year">2025</span>
+          </div>
+          <h2 class="proj-title">Rab Cap</h2>
+          <p class="proj-desc">
+            Sleek headwear e-commerce store with product filtering, shopping cart,
+            and a bold visual identity that reflects the brand's street-fashion aesthetic.
+          </p>
+          <div class="proj-details">
+            <div class="proj-detail-col">
+              <p class="pd-label">Role</p>
+              <p class="pd-value">Designer &amp; Developer</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Timeline</p>
+              <p class="pd-value">2 weeks</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Platform</p>
+              <p class="pd-value">React · Shopify</p>
+            </div>
+          </div>
+          <div class="proj-tags">
+            <span>React</span>
+            <span>Shopify</span>
+            <span>UI Design</span>
+            <span>Cart &amp; Checkout</span>
+          </div>
+          <a href="https://owenpioneers-jpg.github.io/RABCAP/" class="proj-cta" target="_blank" rel="noopener">
+            View Live Site <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ── 03 · Rab Watch Dealers ── -->
+      <article
+        class="proj-card reveal"
+        data-category="ecommerce"
+        data-delay="160"
+        id="rabwatch"
+      >
+        <a href="#" class="proj-card-link" target="_blank" rel="noopener" aria-label="Visit Rab Watch Dealers">
+          <div class="proj-img">
+            <img
+              src="images/rabwd.jpg"
+              alt="Rab Watch Dealers — Luxury Timepieces"
+              loading="lazy"
+            />
+            <div class="proj-img-overlay">
+              <span class="proj-visit">Visit Site ↗</span>
+            </div>
+          </div>
+        </a>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-num">03</span>
+            <span class="proj-cat">E-Commerce · Luxury Retail</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <h2 class="proj-title">Rab Watch Dealers</h2>
+          <p class="proj-desc">
+            Luxury watch dealership site with cinematic full-screen product showcases,
+            enquiry flows and a refined dark aesthetic worthy of premium timepieces.
+          </p>
+          <div class="proj-details">
+            <div class="proj-detail-col">
+              <p class="pd-label">Role</p>
+              <p class="pd-value">Designer &amp; Developer</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Timeline</p>
+              <p class="pd-value">3 weeks</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Platform</p>
+              <p class="pd-value">HTML/CSS/JS</p>
+            </div>
+          </div>
+          <div class="proj-tags">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>3D Preview</span>
+            <span>Dark Theme</span>
+          </div>
+          <a href="#" class="proj-cta" target="_blank" rel="noopener">
+            View Live Site <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ── 04 · City Scope Pharmacy ── -->
+      <article
+        class="proj-card reveal"
+        data-category="webapp"
+        data-delay="0"
+        id="cityscope"
+      >
+        <a href="https://owenpioneers-jpg.github.io/City-Scope-Pharmacy-System/" class="proj-card-link" target="_blank" rel="noopener" aria-label="Visit City Scope Pharmacy">
+          <div class="proj-img">
+            <img
+              src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=900&q=80"
+              alt="City Scope Pharmacy System"
+              loading="lazy"
+            />
+            <div class="proj-img-overlay">
+              <span class="proj-visit">Visit Site ↗</span>
+            </div>
+          </div>
+        </a>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-num">04</span>
+            <span class="proj-cat">Web App · Healthcare</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <h2 class="proj-title">City Scope Pharmacy</h2>
+          <p class="proj-desc">
+            Pharmacy management system built for a Nairobi-based pharmacy covering
+            inventory tracking, POS, prescription management and staff dashboards.
+          </p>
+          <div class="proj-details">
+            <div class="proj-detail-col">
+              <p class="pd-label">Role</p>
+              <p class="pd-value">Full-Stack Developer</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Timeline</p>
+              <p class="pd-value">6 weeks</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Stack</p>
+              <p class="pd-value">React · Node · MySQL</p>
+            </div>
+          </div>
+          <div class="proj-tags">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>MySQL</span>
+            <span>Dashboard</span>
+          </div>
+          <a href="https://owenpioneers-jpg.github.io/City-Scope-Pharmacy-System/" class="proj-cta" target="_blank" rel="noopener">
+            View Live Site <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ── 05 · Rab Fitness Gym ── -->
+      <article
+        class="proj-card reveal"
+        data-category="brand"
+        data-delay="80"
+        id="rabfitness"
+      >
+        <a href="https://owenpioneers-jpg.github.io/RAB-Fitness-Gym/" class="proj-card-link" target="_blank" rel="noopener" aria-label="Visit Rab Fitness Gym">
+          <div class="proj-img">
+            <img
+              src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900&q=80"
+              alt="Rab Fitness Gym Website"
+              loading="lazy"
+            />
+            <div class="proj-img-overlay">
+              <span class="proj-visit">Visit Site ↗</span>
+            </div>
+          </div>
+        </a>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-num">05</span>
+            <span class="proj-cat">Brand Website · Fitness</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <h2 class="proj-title">Rab Fitness Gym</h2>
+          <p class="proj-desc">
+            High-energy gym brand site with class scheduling, membership plan
+            comparison, trainer profiles and a bold visual identity built to convert
+            visitors into members.
+          </p>
+          <div class="proj-details">
+            <div class="proj-detail-col">
+              <p class="pd-label">Role</p>
+              <p class="pd-value">Designer &amp; Developer</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Timeline</p>
+              <p class="pd-value">2 weeks</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Platform</p>
+              <p class="pd-value">HTML/CSS/JS</p>
+            </div>
+          </div>
+          <div class="proj-tags">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>Scheduling</span>
+            <span>UI/UX</span>
+          </div>
+          <a href="https://owenpioneers-jpg.github.io/RAB-Fitness-Gym/" class="proj-cta" target="_blank" rel="noopener">
+            View Live Site <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ── 06 · Rab Massage & Spa ── -->
+      <article
+        class="proj-card reveal"
+        data-category="brand"
+        data-delay="160"
+        id="rabspa"
+      >
+        <a href="https://owenpioneers-jpg.github.io/massage-and-spa/" class="proj-card-link" target="_blank" rel="noopener" aria-label="Visit Rab Massage and Spa">
+          <div class="proj-img">
+            <img
+              src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=80"
+              alt="Rab Massage and Spa"
+              loading="lazy"
+            />
+            <div class="proj-img-overlay">
+              <span class="proj-visit">Visit Site ↗</span>
+            </div>
+          </div>
+        </a>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-num">06</span>
+            <span class="proj-cat">Brand Website · Wellness</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <h2 class="proj-title">Rab Massage &amp; Spa</h2>
+          <p class="proj-desc">
+            Calming, luxury spa website with online booking, detailed service menus,
+            therapist profiles and a serene visual experience that puts visitors
+            in the right mood before they even walk through the door.
+          </p>
+          <div class="proj-details">
+            <div class="proj-detail-col">
+              <p class="pd-label">Role</p>
+              <p class="pd-value">Designer &amp; Developer</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Timeline</p>
+              <p class="pd-value">2 weeks</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Platform</p>
+              <p class="pd-value">HTML/CSS/JS</p>
+            </div>
+          </div>
+          <div class="proj-tags">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>Booking UI</span>
+            <span>Wellness</span>
+          </div>
+          <a href="https://owenpioneers-jpg.github.io/massage-and-spa/" class="proj-cta" target="_blank" rel="noopener">
+            View Live Site <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ── 07 · Christ Our Firm Foundation Church ── -->
+      <article
+        class="proj-card reveal"
+        data-category="web"
+        data-delay="0"
+        id="coffc"
+      >
+        <a href="https://owenpioneers-jpg.github.io/coffchurch/" class="proj-card-link" target="_blank" rel="noopener" aria-label="Visit COFFC Website">
+          <div class="proj-img">
+            <img
+              src="images/COFFC.jpeg"
+              alt="Christ Our Firm Foundation Church Website"
+              loading="lazy"
+            />
+            <div class="proj-img-overlay">
+              <span class="proj-visit">Visit Site ↗</span>
+            </div>
+          </div>
+        </a>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-num">07</span>
+            <span class="proj-cat">Multi-Page Website · Church</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <h2 class="proj-title">Christ Our Firm Foundation</h2>
+          <p class="proj-desc">
+            Seven-page church website for COFFC Nairobi featuring an interactive events
+            calendar, downloadable PDF sermons generated via jsPDF, a giving portal,
+            ministries page and a volunteer sign-up form with Formspree integration.
+          </p>
+          <div class="proj-details">
+            <div class="proj-detail-col">
+              <p class="pd-label">Role</p>
+              <p class="pd-value">Designer &amp; Developer</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Timeline</p>
+              <p class="pd-value">5 weeks</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Platform</p>
+              <p class="pd-value">HTML/CSS/JS · jsPDF</p>
+            </div>
+          </div>
+          <div class="proj-tags">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>jsPDF</span>
+            <span>Formspree</span>
+            <span>7 Pages</span>
+          </div>
+          <a href="https://owenpioneers-jpg.github.io/coffchurch/" class="proj-cta" target="_blank" rel="noopener">
+            View Live Site <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+       <!-- ── 08 · portfolio ── -->
+       <article
+        class="proj-card reveal"
+        data-category="portfolio"
+        data-delay="80"
+        id="portfolio"
+      >
+        <a href="https://owenpioneers-jpg.github.io/B.AKINYI/" class="proj-card-link" target="_blank" rel="noopener" aria-label="Visit Rab Cap">
+          <div class="proj-img">
+            <img
+              src="images/portfolio.jpg"
+              alt="Portfolio"
+              loading="lazy"
+            />
+            <div class="proj-img-overlay">
+              <span class="proj-visit">Visit Site ↗</span>
+            </div>
+          </div>
+        </a>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-num">02</span>
+            <span class="proj-cat">Professional Portfolio</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <h2 class="proj-title">Portfolio</h2>
+          <p class="proj-desc">
+           professional portfolio website designed to showcase your work, skills and experience in a clean, modern format. Perfect for freelancers, creatives and professionals looking to make a strong impression online.
+          </p>
+          <div class="proj-details">
+            <div class="proj-detail-col">
+              <p class="pd-label">Role</p>
+              <p class="pd-value">Designer &amp; Developer</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Timeline</p>
+              <p class="pd-value">2 weeks</p>
+            </div>
+            <div class="proj-detail-col">
+              <p class="pd-label">Platform</p>
+              <p class="pd-value">React · Shopify</p>
+            </div>
+          </div>
+          <div class="proj-tags">
+            <span>React</span>
+            <span>Advanced JavaScript</span>
+            <span>UI Design</span>
+            <span>Cart &amp; Checkout</span>
+          </div>
+          <a href="https://owenpioneers-jpg.github.io/B.AKINYI/" class="proj-cta" target="_blank" rel="noopener">
+            View Live Site <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Empty state (shown when filter returns 0 results) -->
+    <div class="projects-empty" id="projectsEmpty" aria-live="polite">
+      <p>No projects match that filter yet.</p>
+      <button class="filter-reset" id="filterReset">Show all projects</button>
+    </div>
+
+  </main>
+
+  <!-- ░░ CTA BAND ░░ -->
+  <section class="projects-cta reveal">
+    <div class="projects-cta-inner">
+      <div class="projects-cta-text">
+        <p class="projects-cta-label">Like what you see?</p>
+        <h2 class="projects-cta-title">
+          Let's add your project<br /><em>to this list.</em>
+        </h2>
+        <a href="contact.html" class="btn-primary">Start a Project</a>
+      </div>
+      <div class="projects-cta-meta">
+        <p>owenpioneers@gmail.com</p>
+        <p>+254 742 184 483</p>
+        <p>Nairobi, Kenya</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">P.O Owen Amisi<span class="logo-dot">.</span></a>
+        <p>Creating immersive digital experiences through design and cutting-edge technology.</p>
+           <div class="footer-socials">
+          <a href="https://github.com/owenpioneers-jpg" aria-label="GitHub">GH</a>
+          <a href="https://instagram.com/owenicardi17" aria-label="Instagram">IG</a>
+          <a href="https://facebook.com/owenmanzur" aria-label="Facebook">FB</a>
+<a href="whatsapp://send?phone=254742184483" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#webdev">Web Development</a></li>
+          <li><a href="services.html#uxdesign">UI/UX Design</a></li>
+          <li><a href="services.html#interactive">3D &amp; Interactive</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+          <li><a href="services.html#redesign">Web Redesign</a></li>
+          <li><a href="services.html#maintenance">Website Maintenance</a></li>
+             <li><a href="services.html#blogwriting">Blog Writing</a></li>
+          <li><a href="services.html#portfolio">Portfolio Development</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:owenpioneers@gmail.com">owenpioneers@gmail.com</a></li>
+          <li><a href="tel:+254742184483">+254 742 184 483</a></li>
+          <li><a href="contact.html">Hire Me</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Perminter Owen Otieno. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+
+</body>
+</html>
