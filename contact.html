@@ -144,11 +144,11 @@
             <div class="select-wrap">
               <select id="budget" name="budget" required>
                 <option value="" disabled selected>Select a range</option>
-                <option value="under-500">Under 7000ksh</option>
-                <option value="500-2000">7000ksh – 15000ksh</option>
-                <option value="2000-5000">15000ksh – 20000ksh</option>
-                <option value="5000-15000">20000ksh – 30000ksh</option>
-                <option value="15000plus">30000ksh+</option>
+                <option value="under-500">Under 10000ksh</option>
+                <option value="500-2000">10000ksh – 20000ksh</option>
+                <option value="2000-5000">20000ksh – 25000ksh</option>
+                <option value="5000-15000">25000ksh – 35000ksh</option>
+                <option value="15000plus">35000ksh+</option>
               </select>
               <span class="select-arrow">↓</span>
             </div>
@@ -166,6 +166,8 @@
             <button type="button" class="chip" data-value="consulting">Consulting</button>
             <button type="button" class="chip" data-value="redesign">Web Redesign</button>
             <button type="button" class="chip" data-value="maintenance">Maintenance</button>
+            <button type="button" class="chip" data-value="blog writing">Blog</button>
+            <button type="button" class="chip" data-value="portfolio development">Portfolio</button>
           </div>
           <input type="hidden" id="selectedService" name="service" />
           <span class="field-error" id="serviceError">Please select a service.</span>
@@ -178,7 +180,7 @@
             id="message"
             name="message"
             rows="6"
-            placeholder="Tell me about your project — goals, timeline, any reference sites you love..."
+            placeholder="Tell me about your project goals, timeline, any reference sites you love..."
             required
           ></textarea>
           <span class="char-count" id="charCount">0 / 1000</span>
@@ -212,7 +214,7 @@
         <span class="avail-dot"></span>
         <div>
           <p class="avail-status">Currently Available</p>
-          <p class="avail-note">Open to new projects — typical start date within 2 weeks.</p>
+          <p class="avail-note">Open to new projects typical start date within 2 weeks.</p>
         </div>
       </div>
 
@@ -280,7 +282,7 @@
           <summary class="faq-q">How long does a project take?</summary>
           <p class="faq-a">
             Simple sites: 1 – 3 weeks. Full web apps: 6 – 12 weeks.
-            It depends on scope — we'll agree a clear timeline before starting.
+            It depends on scope we'll agree a clear timeline before starting.
           </p>
         </details>
 
